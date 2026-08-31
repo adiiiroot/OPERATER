@@ -1,0 +1,111 @@
+:root {
+    --primary-color: #3b82f6;
+    --primary-dark: #1d4ed8;
+    --background: #f3f7ff;
+    --surface: #ffffff;
+    --text: #1f2937;
+    --muted: #6b7280;
+    --danger: #dc2626;
+    --border: #dbe3f0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #e0f2fe, #f8fafc);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text);
+}
+
+.container {
+    width: min(90%, 480px);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    padding: 30px 24px;
+}
+
+h1 {
+    margin: 0 0 20px;
+    text-align: center;
+    font-size: 2rem;
+    text-transform: capitalize;
+    color: var(--primary-dark);
+}
+
+.input-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+button {
+    border: none;
+    background: var(--primary-color);
+    color: white;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background: var(--primary-dark);
+    transform: translateY(-1px);
+}
+
+#weather-info {
+    background: #f8fbff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 16px;
+    margin-top: 10px;
+}
+
+#weather-info h2 {
+    margin: 0 0 8px;
+    font-size: 1.5rem;
+}
+
+#weather-info p {
+    margin: 6px 0;
+    font-size: 1rem;
+    color: var(--text);
+}
+
+#error-message {
+    margin-top: 15px;
+    color: var(--danger);
+    font-size: 0.95rem;
+    text-align: center;
+    display: none;
+}
+
+.hidden {
+    display: none !important;
+}
